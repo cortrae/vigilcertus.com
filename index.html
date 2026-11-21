@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Vigil Certus | Security Questionnaires & Cyber Insurance Applications, Answered with Proof</title>
+<meta name="description" content="Vigil Certus helps B2B vendors complete security questionnaires and cyber insurance applications accurately, backs every answer with evidence, and closes the gaps they expose." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<style>
+  /*
+    BEFORE LAUNCH: replace the two placeholders below everywhere they appear.
+    BOOKING LINK  -> search for  https://cal.com/YOUR-LINK   (your Cal.com or Calendly URL)
+    EMAIL         -> hello@vigilcertus.com  (any address works with your catch-all)
+  */
+  :root {
+    --ink: #0e1714;
+    --ink-2: #16221e;
+    --paper: #f6f5f1;
+    --white: #ffffff;
+    --text: #1b2421;
+    --text-soft: #4a5652;
+    --muted: #7b8682;
+    --line: #dfe3df;
+    --line-dark: #2a3833;
+    --accent: #2f8f66;
+    --accent-soft: #e3f1ea;
+    --accent-bright: #4cc38a;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Inter", system-ui, sans-serif;
+    color: var(--text);
+    background: var(--paper);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 32px; }
+
+  .label {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  h1, h2, h3 { font-family: "Instrument Serif", serif; font-weight: 400; letter-spacing: -0.01em; }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-weight: 500; font-size: 15px;
+    padding: 14px 24px; border-radius: 6px;
+    text-decoration: none; transition: transform .15s ease, background .15s ease, border-color .15s ease;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-primary { background: var(--accent); color: var(--white); }
+  .btn-primary:hover { background: #267a56; }
+  .btn-ghost { border: 1px solid var(--line-dark); color: var(--paper); }
+  .btn-ghost:hover { border-color: var(--accent-bright); }
+  .btn-ghost-light { border: 1px solid var(--line); color: var(--text); background: var(--white); }
+  .btn-ghost-light:hover { border-color: var(--accent); }
+
+  /* Nav */
+  nav {
+    background: var(--ink); color: var(--paper);
+    position: sticky; top: 0; z-index: 10;
+    border-bottom: 1px solid var(--line-dark);
+  }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  .brand-mark {
+    width: 26px; height: 26px; border: 1.5px solid var(--accent-bright); border-radius: 50%;
+    display: grid; place-items: center;
+  }
+  .brand-mark span { width: 8px; height: 8px; background: var(--accent-bright); border-radius: 50%; }
+  .brand-name { font-family: "Instrument Serif", serif; font-size: 24px; letter-spacing: 0.01em; }
+  .nav-links { display: flex; align-items: center; gap: 28px; font-size: 14px; }
+  .nav-links a { text-decoration: none; color: #b9c4bf; }
+  .nav-links a:hover { color: var(--white); }
+  .nav-links .btn { padding: 9px 16px; font-size: 14px; color: var(--white); }
+
+  /* Hero */
+  .hero { background: var(--ink); color: var(--paper); padding: 96px 0 104px; }
+  .hero h1 { font-size: clamp(44px, 6.4vw, 78px); line-height: 1.03; max-width: 900px; margin: 18px 0 26px; }
+  .hero h1 em { font-style: italic; color: var(--accent-bright); }
+  .hero p.lede { font-size: 19px; color: #b9c4bf; max-width: 640px; margin-bottom: 38px; }
+  .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; }
+  .hero-note { margin-top: 22px; font-size: 13px; color: var(--muted); font-family: "IBM Plex Mono", monospace; }
+
+  /* Triggers */
+  .triggers { background: var(--ink-2); color: var(--paper); border-top: 1px solid var(--line-dark); }
+  .triggers .wrap { display: grid; grid-template-columns: repeat(3, 1fr); }
+  .trigger { padding: 34px 28px 34px 0; border-right: 1px solid var(--line-dark); }
+  .trigger + .trigger { padding-left: 28px; }
+  .trigger:last-child { border-right: none; }
+  .trigger .label { color: var(--accent-bright); margin-bottom: 10px; display: block; }
+  .trigger p { font-family: "Instrument Serif", serif; font-size: 23px; line-height: 1.25; }
+
+  section { padding: 104px 0; }
+  .section-head { max-width: 720px; margin-bottom: 56px; }
+  .section-head h2 { font-size: clamp(36px, 4.4vw, 52px); line-height: 1.08; margin-top: 14px; }
+  .section-head p { margin-top: 18px; font-size: 17px; color: var(--text-soft); }
+
+  /* Steps */
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .step { background: var(--white); border: 1px solid var(--line); border-radius: 10px; padding: 28px 24px; }
+  .step-num { font-family: "IBM Plex Mono", monospace; font-size: 13px; color: var(--accent); margin-bottom: 18px; }
+  .step h3 { font-size: 26px; line-height: 1.15; margin-bottom: 10px; }
+  .step p { font-size: 15px; color: var(--text-soft); }
+
+  /* Proof band */
+  .proof { background: var(--white); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .proof .wrap { display: grid; grid-template-columns: 1.1fr 1fr; gap: 72px; align-items: center; }
+  .proof blockquote { font-family: "Instrument Serif", serif; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.15; }
+  .proof blockquote em { color: var(--accent); }
+  .proof ul { list-style: none; }
+  .proof li { padding: 16px 0; border-bottom: 1px solid var(--line); font-size: 16px; color: var(--text-soft); display: flex; gap: 14px; }
+  .proof li:last-child { border-bottom: none; }
+  .check { flex: 0 0 22px; height: 22px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; font-size: 13px; font-weight: 600; margin-top: 1px; }
+  .proof li strong { color: var(--text); font-weight: 600; }
+
+  /* Packages */
+  .packages { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: stretch; }
+  .pkg { background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 34px 30px; display: flex; flex-direction: column; }
+  .pkg.featured { background: var(--ink); color: var(--paper); border-color: var(--ink); position: relative; }
+  .pkg.featured .pkg-desc, .pkg.featured li { color: #b9c4bf; }
+  .pkg-tag { position: absolute; top: -12px; left: 30px; background: var(--accent); color: var(--white); font-family: "IBM Plex Mono", monospace; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; padding: 5px 10px; border-radius: 4px; }
+  .pkg h3 { font-size: 30px; margin-bottom: 6px; }
+  .pkg-desc { font-size: 15px; color: var(--text-soft); margin-bottom: 22px; min-height: 48px; }
+  .price { font-family: "Instrument Serif", serif; font-size: 46px; line-height: 1; margin-bottom: 4px; }
+  .price-note { font-family: "IBM Plex Mono", monospace; font-size: 12px; color: var(--muted); margin-bottom: 26px; }
+  .pkg ul { list-style: none; margin-bottom: 30px; flex: 1; }
+  .pkg li { font-size: 15px; padding: 8px 0 8px 22px; position: relative; color: var(--text-soft); }
+  .pkg li::before { content: ""; position: absolute; left: 0; top: 16px; width: 9px; height: 1.5px; background: var(--accent); }
+  .pkg.featured li::before { background: var(--accent-bright); }
+  .pkg .btn { justify-content: center; }
+  .pkg-footnote { margin-top: 28px; font-size: 14px; color: var(--muted); }
+
+  /* Sample */
+  .sample { background: var(--accent-soft); }
+  .sample .wrap { display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: center; }
+  .sample h2 { font-size: clamp(32px, 3.8vw, 44px); line-height: 1.1; margin: 12px 0 12px; }
+  .sample p { color: var(--text-soft); max-width: 620px; }
+
+  /* Boundaries */
+  .boundaries { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .bound { border: 1px solid var(--line); border-radius: 10px; padding: 30px; background: var(--white); }
+  .bound h3 { font-size: 26px; margin-bottom: 14px; }
+  .bound ul { list-style: none; }
+  .bound li { padding: 7px 0; color: var(--text-soft); font-size: 15px; }
+  .bound.dont li::before { content: "No: "; font-family: "IBM Plex Mono", monospace; font-size: 12px; color: var(--muted); }
+  .bound.do li::before { content: "Yes: "; font-family: "IBM Plex Mono", monospace; font-size: 12px; color: var(--accent); }
+
+  /* FAQ */
+  .faq { max-width: 820px; }
+  details { border-bottom: 1px solid var(--line); padding: 22px 0; }
+  summary { cursor: pointer; font-size: 18px; font-weight: 500; list-style: none; display: flex; justify-content: space-between; gap: 20px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; font-family: "IBM Plex Mono", monospace; color: var(--accent); font-size: 20px; }
+  details[open] summary::after { content: "–"; }
+  details p { margin-top: 12px; color: var(--text-soft); font-size: 16px; }
+
+  /* Final CTA */
+  .final { background: var(--ink); color: var(--paper); text-align: center; }
+  .final h2 { font-size: clamp(38px, 5vw, 60px); line-height: 1.05; max-width: 820px; margin: 16px auto 20px; }
+  .final p { color: #b9c4bf; max-width: 560px; margin: 0 auto 36px; font-size: 17px; }
+  .final .hero-ctas { justify-content: center; }
+
+  footer { background: var(--ink); color: var(--muted); border-top: 1px solid var(--line-dark); padding: 30px 0; font-size: 13px; }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  footer a { color: #b9c4bf; text-decoration: none; }
+
+  @media (max-width: 900px) {
+    .wrap { padding: 0 20px; }
+    .nav-links a:not(.btn) { display: none; }
+    .triggers .wrap { grid-template-columns: 1fr; }
+    .trigger, .trigger + .trigger { border-right: none; border-bottom: 1px solid var(--line-dark); padding: 26px 0; }
+    .trigger:last-child { border-bottom: none; }
+    .steps { grid-template-columns: 1fr 1fr; }
+    .proof .wrap, .boundaries, .sample .wrap { grid-template-columns: 1fr; gap: 36px; }
+    .packages { grid-template-columns: 1fr; }
+    .pkg.featured { margin-top: 12px; }
+    section { padding: 72px 0; }
+    .hero { padding: 68px 0 76px; }
+  }
+  @media (max-width: 560px) {
+    .steps { grid-template-columns: 1fr; }
+    .hero-ctas .btn { width: 100%; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Vigil Certus home">
+      <span class="brand-mark"><span></span></span>
+      <span class="brand-name">Vigil Certus</span>
+    </a>
+    <div class="nav-links">
+      <a href="#how">How it works</a>
+      <a href="#packages">Packages</a>
+      <a href="#sample">Sample</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-primary" href="https://cal.com/YOUR-LINK" target="_blank" rel="noopener">Book a call</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="label">Security questionnaires · Cyber insurance applications</div>
+    <h1>The questionnaire is on your desk. <em>We'll answer it, with proof.</em></h1>
+    <p class="lede">When a customer's security review or your cyber insurance renewal lands, we complete it accurately, back every answer with documented evidence, and fix the gaps it exposes. No security team required on your side.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href="https://cal.com/YOUR-LINK" target="_blank" rel="noopener">Book a 15-minute call →</a>
+      <a class="btn btn-ghost" href="mailto:hello@vigilcertus.com?subject=Questionnaire%20review">Send us your questionnaire</a>
+    </div>
+    <div class="hero-note">Free gap review on the document you already have. No commitment.</div>
+  </div>
+</header>
+
+<div class="triggers">
+  <div class="wrap">
+    <div class="trigger">
+      <span class="label">The customer</span>
+      <p>"Our biggest customer sent a 200-question security review and the deal is waiting on it."</p>
+    </div>
+    <div class="trigger">
+      <span class="label">The insurer</span>
+      <p>"Our renewal asks about MFA, EDR, and backups, and we're not sure what to say."</p>
+    </div>
+    <div class="trigger">
+      <span class="label">The IT partner</span>
+      <p>"Our MSP can answer yes or no, but nobody owns the whole document."</p>
+    </div>
+  </div>
+</div>
+
+<section id="how">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="label">How it works</div>
+      <h2>From panic to a submitted, defensible answer in about two weeks.</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <h3>Send it over</h3>
+        <p>Forward the questionnaire or insurance application. We review it free and tell you exactly where you stand.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <h3>Assess</h3>
+        <p>A structured intake maps how your business actually runs against CIS Controls v8, the baseline insurers and buyers reference.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <h3>Answer and fix</h3>
+        <p>We prepare every answer with supporting evidence, draft the missing policies, and give you a prioritized plan for real gaps.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">04</div>
+        <h3>Stay ready</h3>
+        <p>You keep an organized evidence folder, so the next questionnaire or renewal takes days instead of weeks.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="proof">
+  <section>
+    <div class="wrap">
+      <blockquote>Your application gets read twice: once at underwriting, and <em>again after a claim.</em></blockquote>
+      <ul>
+        <li><span class="check">✓</span><span><strong>Answers you can defend.</strong> Every response traces back to evidence, not a guess or a blanket "yes."</span></li>
+        <li><span class="check">✓</span><span><strong>A paper trail on file.</strong> What was submitted, why, and the proof behind it, kept for when it's questioned later.</span></li>
+        <li><span class="check">✓</span><span><strong>Claims perspective.</strong> Founded by a licensed insurance adjuster with CompTIA Security+, who knows how statements get examined after a loss.</span></li>
+        <li><span class="check">✓</span><span><strong>Plain language.</strong> You'll understand every answer before you put your name on it.</span></li>
+      </ul>
+    </div>
+  </section>
+</div>
+
+<section id="packages">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="label">Packages</div>
+      <h2>Fixed scope. Fixed price. No hourly surprises.</h2>
+      <p>Every engagement starts with a short call to confirm which package fits. 50% to start, 50% on delivery.</p>
+    </div>
+    <div class="packages">
+      <div class="pkg">
+        <h3>Questionnaire Rescue</h3>
+        <p class="pkg-desc">One document, done right, on deadline.</p>
+        <div class="price">$3,500</div>
+        <div class="price-note">Starting at · 10 business days</div>
+        <ul>
+          <li>One questionnaire or cyber insurance application completed</li>
+          <li>Focused gap assessment behind every answer</li>
+          <li>Evidence for each response</li>
+          <li>Documented record of what was submitted</li>
+        </ul>
+        <a class="btn btn-ghost-light" href="https://cal.com/YOUR-LINK" target="_blank" rel="noopener">Book a call</a>
+      </div>
+      <div class="pkg featured">
+        <span class="pkg-tag">Most chosen</span>
+        <h3>Readiness</h3>
+        <p class="pkg-desc">Answer this one and be ready for the next.</p>
+        <div class="price">$6,500</div>
+        <div class="price-note">Starting at · 10 business days</div>
+        <ul>
+          <li>Everything in Questionnaire Rescue</li>
+          <li>Full CIS Controls v8 IG1 gap assessment</li>
+          <li>Core policy suite drafted for your business</li>
+          <li>Prioritized remediation roadmap</li>
+          <li>Organized evidence folder</li>
+          <li>One additional questionnaire within 90 days, included</li>
+        </ul>
+        <a class="btn btn-primary" href="https://cal.com/YOUR-LINK" target="_blank" rel="noopener">Book a call</a>
+      </div>
+      <div class="pkg">
+        <h3>Custom</h3>
+        <p class="pkg-desc">Custom questionnaires, no existing documentation, or multiple frameworks.</p>
+        <div class="price">$9,500+</div>
+        <div class="price-note">Quoted after discovery · 15 business days</div>
+        <ul>
+          <li>Everything in Readiness</li>
+          <li>Non-standard or enterprise-written questionnaires</li>
+          <li>NIST CSF 2.0 mapping for executive reporting</li>
+          <li>SOC 2 pre-readiness guidance</li>
+        </ul>
+        <a class="btn btn-ghost-light" href="https://cal.com/YOUR-LINK" target="_blank" rel="noopener">Book a call</a>
+      </div>
+    </div>
+    <p class="pkg-footnote">On a tight deadline? Rush delivery in under 5 business days is available. Ongoing support plans are available after your first engagement.</p>
+  </div>
+</section>
+
+<div class="sample" id="sample">
+  <section>
+    <div class="wrap">
+      <div>
+        <div class="label">See the work</div>
+        <h2>Read a sample assessment before you talk to us.</h2>
+        <p>The same format every client receives: intake summary, control-by-control gap table, a plain-language read on what it means, and a roadmap ordered by what matters most.</p>
+      </div>
+      <a class="btn btn-primary" href="vigil-certus-sample-assessment.html" target="_blank" rel="noopener">View sample assessment →</a>
+    </div>
+  </section>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="label">Straight answers</div>
+      <h2>What we do, and what we don't.</h2>
+    </div>
+    <div class="boundaries">
+      <div class="bound do">
+        <h3>What we do</h3>
+        <ul>
+          <li>Prepare accurate answers based on how your business actually operates</li>
+          <li>Document the evidence behind every answer</li>
+          <li>Draft policies and a remediation plan you can act on</li>
+          <li>Keep a record of what was submitted and why</li>
+        </ul>
+      </div>
+      <div class="bound dont">
+        <h3>What we don't do</h3>
+        <ul>
+          <li>Issue certifications, audits, or SOC 2 reports</li>
+          <li>Guarantee insurance approval or a contract award</li>
+          <li>Provide legal advice</li>
+          <li>Submit anything you haven't reviewed and approved</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top: 0;">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="label">FAQ</div>
+      <h2>Common questions</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>What kinds of questionnaires do you handle?</summary>
+        <p>Standard formats like SIG Lite and CAIQ, custom questionnaires written by enterprise buyers, and cyber insurance new-business and renewal applications.</p>
+      </details>
+      <details>
+        <summary>Do you need access to our systems?</summary>
+        <p>Usually not. Most of the work runs on a structured intake and the documentation you already have. If verification needs a configuration check, we walk through it with you, and nothing happens without your written approval.</p>
+      </details>
+      <details>
+        <summary>How fast can you turn it around?</summary>
+        <p>Standard delivery is 10 business days for Questionnaire Rescue and Readiness, and 15 for Custom. Rush delivery in under 5 business days is available when a deadline requires it.</p>
+      </details>
+      <details>
+        <summary>Who signs off on the final answers?</summary>
+        <p>You do. We prepare and document every answer, you review and approve it, and you submit it. That keeps the record accurate and the decision yours.</p>
+      </details>
+      <details>
+        <summary>We're an MSP. Can we bring you in for our clients?</summary>
+        <p>Yes. We can handle the full questionnaire or renewal review under our own scope of work while you keep the client relationship. Ask about partner pricing on a call.</p>
+      </details>
+      <details>
+        <summary>How do you handle the documents we send?</summary>
+        <p>Send questionnaires by email to our inbox rather than through third-party forms. Documents are used only for your engagement and handled under the confidentiality terms in our agreement.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<div class="final">
+  <section>
+    <div class="wrap">
+      <div class="label" style="color: var(--accent-bright);">Get started</div>
+      <h2>Have a questionnaire or renewal on your desk?</h2>
+      <p>Send it over. We'll tell you exactly where the gaps are and what it takes to close them, before you commit to anything.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="https://cal.com/YOUR-LINK" target="_blank" rel="noopener">Book a 15-minute call →</a>
+        <a class="btn btn-ghost" href="mailto:hello@vigilcertus.com?subject=Questionnaire%20review">hello@vigilcertus.com</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Vigil Certus · Leander, Texas</span>
+    <span><a href="mailto:hello@vigilcertus.com">hello@vigilcertus.com</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
