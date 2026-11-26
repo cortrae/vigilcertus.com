@@ -4,11 +4,11 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Vigil Certus | Security questionnaires and cyber insurance applications, answered with proof</title>
-<meta name="description" content="Vigil Certus completes security questionnaires and cyber insurance applications for B2B vendors, backs every answer with documented evidence, and closes the gaps they expose." />
+<meta name="description" content="Vigil Certus completes security questionnaires and cyber insurance applications for B2B companies, backs every answer with documented evidence, and helps fix the gaps they expose." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://vigilcertus.com/" />
 <meta property="og:title" content="Vigil Certus | Security questionnaires, answered with proof" />
-<meta property="og:description" content="We complete security questionnaires and cyber insurance applications accurately, back every answer with evidence, and fix the gaps they expose." />
+<meta property="og:description" content="We complete security questionnaires and cyber insurance applications, back every answer with documented evidence, and help fix the gaps they expose." />
 <meta name="theme-color" content="#0e1714" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -17,9 +17,10 @@
 
 <style>
   /*
-    BEFORE LAUNCH: replace these placeholders everywhere they appear.
-    BOOKING LINK -> https://cal.com/YOUR-LINK   (your Cal.com or Calendly URL)
-    EMAIL        -> hello@vigilcertus.com        (any address works with your catch-all)
+    PLACEHOLDERS TO REPLACE BEFORE LAUNCH
+    FORM    -> https://formspree.io/f/YOUR-FORM-ID   (create a free Formspree form, paste its ID)
+    BOOKING -> https://cal.com/YOUR-LINK            (your Cal.com or Calendly URL)
+    EMAIL   -> hello@vigilcertus.com                (any address works with your catch-all)
   */
   :root {
     --ink: #0e1714;
@@ -38,184 +39,142 @@
     --sans: "Geist", "Inter Tight", system-ui, -apple-system, "Segoe UI", sans-serif;
     --mono: "Geist Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
 
-    /* type scale */
     --t-13: 13px; --t-15: 15px; --t-17: 17px; --t-20: 20px;
-    --t-28: 28px; --t-40: clamp(30px, 3.6vw, 40px); --t-60: clamp(38px, 5.6vw, 60px);
+    --t-28: 28px; --t-40: clamp(30px, 3.6vw, 40px); --t-56: clamp(38px, 5vw, 56px);
   }
 
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; scroll-padding-top: 72px; }
   body {
-    font-family: var(--sans);
-    font-size: 16px;
-    line-height: 1.6;
-    color: var(--text);
-    background: var(--paper);
-    -webkit-font-smoothing: antialiased;
-    text-rendering: optimizeLegibility;
+    font-family: var(--sans); font-size: 16px; line-height: 1.6;
+    color: var(--text); background: var(--paper);
+    -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
   }
   a { color: inherit; }
   :focus-visible { outline: 2px solid var(--accent-bright); outline-offset: 3px; border-radius: 4px; }
-
   .wrap { max-width: 1080px; margin: 0 auto; padding: 0 32px; }
-  .measure { max-width: 65ch; }
+  .measure { max-width: 62ch; }
 
   h1, h2, h3 { font-weight: 600; letter-spacing: -0.03em; line-height: 1.08; }
   h2 { font-size: var(--t-40); }
   h3 { font-size: var(--t-20); letter-spacing: -0.02em; line-height: 1.25; }
+  .intro { color: var(--text-soft); font-size: var(--t-17); margin-top: 16px; }
 
-  .num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
-
-  /* ---------- buttons ---------- */
+  /* buttons and links */
   .btn {
     display: inline-flex; align-items: center; justify-content: center; gap: 8px;
     font: 500 var(--t-15)/1 var(--sans);
     padding: 14px 20px; border-radius: 8px; border: 1px solid transparent;
     text-decoration: none; cursor: pointer;
-    transition: background-color .15s ease, border-color .15s ease, color .15s ease;
+    transition: background-color .15s ease, border-color .15s ease;
   }
   .btn-primary { background: var(--accent); color: var(--white); }
   .btn-primary:hover { background: #297e5a; }
   .btn-secondary { background: var(--white); border-color: var(--line); color: var(--text); }
   .btn-secondary:hover { border-color: var(--text-soft); }
   .btn-sm { padding: 9px 14px; font-size: 14px; }
-
-  .link {
-    font-weight: 500; text-decoration: none;
-    border-bottom: 1px solid currentColor; padding-bottom: 1px;
-    transition: opacity .15s ease;
-  }
+  .link { font-weight: 500; text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 1px; transition: opacity .15s ease; }
   .link:hover { opacity: .75; }
 
-  /* ---------- nav ---------- */
-  .nav {
-    position: sticky; top: 0; z-index: 20;
-    background: var(--ink); border-bottom: 1px solid var(--line-dark);
-  }
+  /* nav */
+  .nav { position: sticky; top: 0; z-index: 20; background: var(--ink); border-bottom: 1px solid var(--line-dark); }
   .nav .wrap { height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-  .wordmark {
-    display: inline-flex; align-items: center; gap: 10px;
-    color: var(--paper); text-decoration: none;
-    font-weight: 600; font-size: 17px; letter-spacing: -0.02em;
-  }
-  .wordmark i { width: 8px; height: 8px; border-radius: 2px; background: var(--accent-bright); display: block; }
+  .wordmark { display: inline-flex; align-items: center; gap: 10px; color: var(--paper); text-decoration: none; font-weight: 600; font-size: 17px; letter-spacing: -0.02em; }
+  .wordmark svg { display: block; }
   .nav-links { display: flex; align-items: center; gap: 28px; }
   .nav-links a:not(.btn) { color: var(--muted); text-decoration: none; font-size: 14px; transition: color .15s ease; }
   .nav-links a:not(.btn):hover { color: var(--paper); }
 
-  /* ---------- hero ---------- */
+  /* hero */
   .hero { background: var(--ink); color: var(--paper); }
-  .hero-grid {
-    display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
-    gap: 64px; align-items: center; padding: 96px 0 88px;
-  }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 56px; align-items: center; padding: 96px 0 88px; }
   .kicker { font-size: var(--t-13); color: var(--muted); margin-bottom: 24px; }
-  .kicker b { color: var(--accent-bright); font-weight: 500; }
-  .hero h1 { font-size: var(--t-60); margin-bottom: 24px; }
+  .hero h1 { font-size: var(--t-56); margin-bottom: 24px; }
   .hero h1 span { color: var(--muted); }
-  .hero .lede { font-size: var(--t-17); color: var(--muted); max-width: 52ch; margin-bottom: 32px; }
+  .hero .lede { font-size: var(--t-17); color: var(--muted); max-width: 50ch; margin-bottom: 32px; }
   .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; }
   .hero-actions .link { color: var(--accent-bright); font-size: var(--t-15); }
   .hero-note { margin-top: 24px; font-size: var(--t-13); color: var(--muted); }
 
-  /* product visual */
-  .qcard {
-    background: var(--ink-2); border: 1px solid var(--line-dark); border-radius: 12px;
-    overflow: hidden;
-  }
-  .qcard-head {
-    display: flex; justify-content: space-between; align-items: center; gap: 16px;
-    padding: 16px 20px; border-bottom: 1px solid var(--line-dark);
-    font-size: var(--t-13); color: var(--muted);
-  }
+  /* evidence card */
+  .qcard { background: var(--ink-2); border: 1px solid var(--line-dark); border-radius: 12px; overflow: hidden; }
+  .qcard-head { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 20px; border-bottom: 1px solid var(--line-dark); font-size: var(--t-13); color: var(--muted); }
   .qcard-head strong { color: var(--paper); font-weight: 500; }
-  .qrow {
-    display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px; align-items: center;
-    padding: 16px 20px; border-bottom: 1px solid var(--line-dark);
-  }
-  .qrow:last-of-type { border-bottom: none; }
+  .qrow { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px; align-items: start; padding: 16px 20px; border-bottom: 1px solid var(--line-dark); }
   .qtext { font-size: var(--t-15); color: var(--paper); line-height: 1.4; }
   .qid { display: block; font-family: var(--mono); font-size: 12px; color: var(--muted); margin-bottom: 4px; }
-  .qstatus { position: relative; display: grid; justify-items: end; min-width: 132px; }
-  .pill {
-    grid-area: 1 / 1; font-size: 12px; font-weight: 500; line-height: 1;
-    padding: 7px 10px; border-radius: 6px; white-space: nowrap;
-  }
+  .qfile { display: block; margin-top: 8px; font-family: var(--mono); font-size: 11px; color: var(--accent-bright); opacity: 0; }
+  .qstatus { display: grid; justify-items: end; min-width: 92px; padding-top: 18px; }
+  .pill { grid-area: 1 / 1; font-size: 12px; font-weight: 500; line-height: 1; padding: 7px 10px; border-radius: 6px; white-space: nowrap; }
   .pill-unknown { color: var(--muted); border: 1px solid var(--line-dark); }
   .pill-answered { color: var(--ink); background: var(--accent-bright); opacity: 0; }
-  .evidence {
-    grid-area: 2 / 1; margin-top: 6px; font-family: var(--mono); font-size: 11px;
-    color: var(--accent-bright); white-space: nowrap; opacity: 0;
-  }
-  .qcard-foot {
-    padding: 14px 20px; border-top: 1px solid var(--line-dark);
-    display: flex; justify-content: space-between; gap: 16px;
-    font-size: var(--t-13); color: var(--muted);
-  }
-  .meter { flex: 1; max-width: 160px; height: 4px; background: var(--line-dark); border-radius: 4px; align-self: center; overflow: hidden; }
+  .qcard-foot { padding: 14px 20px; display: flex; justify-content: space-between; gap: 16px; font-size: var(--t-13); color: var(--muted); }
+  .meter { flex: 1; max-width: 140px; height: 4px; background: var(--line-dark); border-radius: 4px; align-self: center; overflow: hidden; }
   .meter i { display: block; height: 100%; width: 0; background: var(--accent-bright); }
 
   @keyframes fadeOut { to { opacity: 0; } }
   @keyframes fadeIn { to { opacity: 1; } }
   @keyframes fill { to { width: 100%; } }
   .qrow .pill-unknown { animation: fadeOut .4s ease forwards; }
-  .qrow .pill-answered, .qrow .evidence { animation: fadeIn .4s ease forwards; }
+  .qrow .pill-answered, .qrow .qfile { animation: fadeIn .4s ease forwards; }
   .qrow:nth-of-type(1) * { animation-delay: .8s; }
   .qrow:nth-of-type(2) * { animation-delay: 1.4s; }
   .qrow:nth-of-type(3) * { animation-delay: 2.0s; }
   .qrow:nth-of-type(4) * { animation-delay: 2.6s; }
   .meter i { animation: fill 2.2s ease .8s forwards; }
   @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
     .qrow .pill-unknown { animation: none; opacity: 0; }
-    .qrow .pill-answered, .qrow .evidence { animation: none; opacity: 1; }
+    .qrow .pill-answered, .qrow .qfile { animation: none; opacity: 1; }
     .meter i { animation: none; width: 100%; }
   }
 
-  /* triggers strip */
-  .voices { border-top: 1px solid var(--line-dark); }
-  .voices ul { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .voices li { padding: 28px 32px 32px 0; color: var(--paper); font-size: var(--t-15); line-height: 1.5; }
-  .voices li + li { padding-left: 32px; border-left: 1px solid var(--line-dark); }
-  .voices cite { display: block; margin-top: 8px; font-style: normal; font-size: var(--t-13); color: var(--muted); }
-
-  /* ---------- sections ---------- */
+  /* sections */
   .section { padding: 112px 0; }
   .section-white { background: var(--white); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-  .intro { color: var(--text-soft); font-size: var(--t-17); margin-top: 16px; }
+  .split { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: 80px; align-items: start; }
+
+  /* pain */
+  .pains { list-style: none; counter-reset: pain; }
+  .pains li { padding: 28px 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 16px; }
+  .pains li:last-child { border-bottom: 1px solid var(--line); }
+  .pains li::before { counter-increment: pain; content: "0" counter(pain); font-family: var(--mono); font-size: var(--t-13); color: var(--accent); padding-top: 3px; }
+  .pains h3 { margin-bottom: 6px; }
+  .pains p { color: var(--text-soft); font-size: var(--t-15); }
 
   /* how it works */
-  .how { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 80px; align-items: start; }
-  .how-head { position: sticky; top: 112px; }
-  .steps { list-style: none; position: relative; }
-  .steps::before {
-    content: ""; position: absolute; left: 15px; top: 16px; bottom: 16px;
-    width: 1px; background: var(--line);
-  }
-  .steps li { position: relative; display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 24px; padding-bottom: 40px; }
-  .steps li:last-child { padding-bottom: 0; }
-  .step-n {
-    position: relative; z-index: 1; width: 32px; height: 32px; border-radius: 8px;
-    display: grid; place-items: center;
-    background: var(--paper); border: 1px solid var(--line);
-    font-family: var(--mono); font-size: 12px; color: var(--accent);
-  }
-  .steps h3 { margin: 4px 0 8px; }
+  .steps { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; margin-top: 56px; position: relative; }
+  .steps::before { content: ""; position: absolute; top: 16px; left: 16px; right: 16px; height: 1px; background: var(--line); }
+  .steps li { position: relative; }
+  .step-n { position: relative; z-index: 1; width: 32px; height: 32px; border-radius: 8px; display: grid; place-items: center; background: var(--white); border: 1px solid var(--line); font-family: var(--mono); font-size: 12px; color: var(--accent); margin-bottom: 24px; }
+  .steps h3 { margin-bottom: 8px; }
   .steps p { color: var(--text-soft); font-size: var(--t-15); }
 
-  /* read twice */
-  .statement { font-size: var(--t-60); max-width: 18ch; }
+  /* services */
+  .services { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 56px; border-top: 1px solid var(--line); }
+  .service { padding: 40px 48px 0 0; }
+  .service + .service { padding: 40px 0 0 48px; border-left: 1px solid var(--line); }
+  .service h3 { font-size: var(--t-28); margin-bottom: 12px; }
+  .service > p { color: var(--text-soft); font-size: var(--t-15); margin-bottom: 20px; }
+  .service ul { list-style: none; }
+  .service li { font-size: var(--t-15); color: var(--text-soft); padding: 8px 0 8px 20px; position: relative; }
+  .service li::before { content: ""; position: absolute; left: 0; top: 18px; width: 8px; height: 1px; background: var(--accent); }
+
+  /* why us */
+  .statement { font-size: var(--t-56); max-width: 18ch; }
   .statement span { color: var(--accent); }
-  .points { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 64px; margin-top: 64px; }
-  .points li { padding: 24px 0; border-top: 1px solid var(--line); color: var(--text-soft); font-size: var(--t-15); }
+  .why-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; margin-top: 56px; }
+  .why-body > p { color: var(--text-soft); font-size: var(--t-17); }
+  .points { list-style: none; }
+  .points li { padding: 20px 0; border-top: 1px solid var(--line); color: var(--text-soft); font-size: var(--t-15); }
+  .points li:last-child { border-bottom: 1px solid var(--line); }
   .points strong { display: block; color: var(--text); font-weight: 600; font-size: var(--t-17); margin-bottom: 4px; letter-spacing: -0.01em; }
+  .founder { margin-top: 24px; padding-left: 16px; border-left: 2px solid var(--accent); color: var(--text); font-size: var(--t-15); }
 
   /* packages */
   .pk-head { display: flex; justify-content: space-between; align-items: end; gap: 40px; margin-bottom: 48px; }
   .pk-head .intro { margin-top: 0; max-width: 40ch; }
-  .tiers {
-    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
-    background: var(--white); border: 1px solid var(--line); border-radius: 12px; overflow: hidden;
-  }
+  .tiers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); background: var(--white); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
   .tier { padding: 32px; display: flex; flex-direction: column; }
   .tier + .tier { border-left: 1px solid var(--line); }
   .tier.emph { background: var(--accent-soft); box-shadow: inset 0 2px 0 var(--accent); }
@@ -231,12 +190,8 @@
   .tier .btn { width: 100%; }
   .pk-foot { margin-top: 24px; font-size: var(--t-15); color: var(--text-soft); }
 
-  /* sample */
-  .sample {
-    margin-top: 64px; padding: 32px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
-    display: flex; justify-content: space-between; align-items: center; gap: 32px;
-  }
-  .sample h3 { font-size: var(--t-20); margin-bottom: 6px; }
+  .sample { margin-top: 64px; padding: 32px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; gap: 32px; }
+  .sample h3 { margin-bottom: 6px; }
   .sample p { color: var(--text-soft); font-size: var(--t-15); }
 
   /* do / don't */
@@ -249,65 +204,87 @@
   .bounds .no li { color: var(--muted); }
 
   /* faq */
-  .faq-grid { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 80px; align-items: start; }
-  details { border-top: 1px solid var(--line); }
-  details:last-child { border-bottom: 1px solid var(--line); }
-  summary {
-    list-style: none; cursor: pointer; padding: 20px 0;
-    display: flex; justify-content: space-between; align-items: center; gap: 24px;
-    font-size: var(--t-17); font-weight: 500; letter-spacing: -0.01em;
+  .faq-item { border-top: 1px solid var(--line); }
+  .faq-item:last-child { border-bottom: 1px solid var(--line); }
+  .faq-q {
+    width: 100%; background: none; border: 0; cursor: pointer; text-align: left;
+    padding: 20px 0; display: flex; justify-content: space-between; align-items: center; gap: 24px;
+    font: 500 var(--t-17)/1.4 var(--sans); letter-spacing: -0.01em; color: var(--text);
   }
-  summary::-webkit-details-marker { display: none; }
-  summary::after {
-    content: ""; flex: 0 0 8px; height: 8px; margin-right: 4px;
-    border-right: 1.5px solid var(--muted); border-bottom: 1.5px solid var(--muted);
-    transform: rotate(45deg) translateY(-3px); transition: transform .2s ease;
-  }
-  details[open] summary::after { transform: rotate(-135deg) translateY(-1px); }
-  details p { padding: 0 32px 24px 0; color: var(--text-soft); font-size: var(--t-15); }
+  .faq-q::after { content: ""; flex: 0 0 8px; height: 8px; margin-right: 4px; border-right: 1.5px solid var(--muted); border-bottom: 1.5px solid var(--muted); transform: rotate(45deg) translateY(-3px); transition: transform .2s ease; }
+  .faq-q[aria-expanded="true"]::after { transform: rotate(-135deg) translateY(-1px); }
+  .faq-a { display: none; padding: 0 32px 24px 0; color: var(--text-soft); font-size: var(--t-15); }
+  .faq-a.open { display: block; }
 
-  /* closing */
-  .closing { background: var(--ink); color: var(--paper); }
-  .closing .wrap { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 64px; align-items: end; padding-top: 96px; padding-bottom: 96px; }
-  .closing p { color: var(--muted); font-size: var(--t-17); margin-top: 16px; max-width: 48ch; }
-  .closing-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; justify-self: end; }
-  .closing-actions .link { color: var(--accent-bright); font-size: var(--t-15); }
+  /* review form */
+  .review { background: var(--ink); color: var(--paper); }
+  .review .wrap { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 72px; align-items: start; padding-top: 104px; padding-bottom: 104px; }
+  .review-copy p { color: var(--muted); font-size: var(--t-17); margin-top: 16px; }
+  .review-alt { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line-dark); font-size: var(--t-15); color: var(--muted); }
+  .review-alt a { color: var(--accent-bright); }
+  .review-alt p + p { margin-top: 12px; }
+
+  form { background: var(--ink-2); border: 1px solid var(--line-dark); border-radius: 12px; padding: 32px; }
+  .field { margin-bottom: 20px; }
+  .row-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  label { display: block; font-size: var(--t-13); color: var(--paper); font-weight: 500; margin-bottom: 8px; }
+  input, select {
+    width: 100%; font: 400 var(--t-15)/1.4 var(--sans); color: var(--paper);
+    background: var(--ink); border: 1px solid var(--line-dark); border-radius: 8px; padding: 12px 14px;
+    transition: border-color .15s ease;
+  }
+  input::placeholder { color: var(--muted); }
+  input:focus, select:focus { outline: none; border-color: var(--accent-bright); }
+  select { appearance: none; -webkit-appearance: none; cursor: pointer;
+    background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+    background-position: calc(100% - 20px) 50%, calc(100% - 15px) 50%; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 40px; }
+  form .btn { width: 100%; margin-top: 4px; }
+  .form-note { margin-top: 16px; font-size: var(--t-13); color: var(--muted); }
+  .form-note a { color: var(--accent-bright); }
+  .form-status { display: none; margin-top: 16px; padding: 14px 16px; border-radius: 8px; font-size: var(--t-15); }
+  .form-status.ok { display: block; background: var(--accent-soft); color: var(--ink); }
+  .form-status.err { display: block; border: 1px solid var(--line-dark); color: var(--paper); }
+  .form-status a { color: inherit; }
 
   footer { background: var(--ink); border-top: 1px solid var(--line-dark); color: var(--muted); font-size: var(--t-13); }
-  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding-top: 24px; padding-bottom: 24px; }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px; padding-top: 24px; padding-bottom: 24px; }
+  footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
   footer a { color: var(--muted); text-decoration: none; }
   footer a:hover { color: var(--paper); }
 
-  /* ---------- responsive ---------- */
+  /* responsive */
   @media (max-width: 960px) {
     .hero-grid { grid-template-columns: 1fr; gap: 48px; padding: 72px 0 64px; }
-    .how, .faq-grid { grid-template-columns: 1fr; gap: 40px; }
-    .how-head { position: static; }
+    .split, .why-body, .review .wrap { grid-template-columns: 1fr; gap: 40px; }
     .tiers { grid-template-columns: 1fr; }
     .tier + .tier { border-left: none; border-top: 1px solid var(--line); }
     .tier-desc { min-height: 0; }
     .pk-head { flex-direction: column; align-items: start; gap: 16px; }
-    .closing .wrap { grid-template-columns: 1fr; gap: 32px; }
-    .closing-actions { justify-self: start; }
   }
   @media (max-width: 760px) {
     .wrap { padding: 0 20px; }
     .nav-links a:not(.btn) { display: none; }
     .section { padding: 80px 0; }
-    .voices ul { grid-template-columns: 1fr; }
-    .voices li, .voices li + li { padding: 20px 0; border-left: none; }
-    .voices li + li { border-top: 1px solid var(--line-dark); }
-    .points { grid-template-columns: 1fr; margin-top: 40px; }
-    .bounds { grid-template-columns: 1fr; gap: 40px; }
+    .steps { grid-template-columns: 1fr; gap: 32px; }
+    .steps::before { top: 16px; bottom: 16px; left: 16px; right: auto; width: 1px; height: auto; }
+    .steps li { display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 20px; }
+    .step-n { margin-bottom: 0; }
+    .services, .bounds { grid-template-columns: 1fr; }
+    .service, .service + .service { padding: 32px 0 0; border-left: none; }
+    .service + .service { margin-top: 32px; border-top: 1px solid var(--line); }
+    .bounds { gap: 40px; }
     .bounds > div, .bounds > div + div { padding: 0; border-left: none; }
     .sample { flex-direction: column; align-items: start; }
+    .review .wrap { padding-top: 80px; padding-bottom: 80px; }
+    form { padding: 24px; }
   }
   @media (max-width: 440px) {
-    .qrow { grid-template-columns: 1fr; gap: 10px; }
-    .qstatus { justify-items: start; min-width: 0; }
+    .qrow { grid-template-columns: 1fr; gap: 8px; }
+    .qstatus { justify-items: start; min-width: 0; padding-top: 0; }
     .qcard-head { flex-direction: column; align-items: start; gap: 4px; }
     .hero-actions { flex-direction: column; align-items: stretch; }
     .hero-actions .link { align-self: start; }
+    .row-2 { grid-template-columns: 1fr; gap: 0; }
     .tier { padding: 24px; }
   }
 </style>
@@ -316,53 +293,60 @@
 
 <header class="nav">
   <div class="wrap">
-    <a class="wordmark" href="#top" aria-label="Vigil Certus, back to top"><i aria-hidden="true"></i>Vigil Certus</a>
+    <a class="wordmark" href="#top" aria-label="Vigil Certus, back to top">
+      <svg width="18" height="20" viewBox="0 0 18 20" fill="none" aria-hidden="true">
+        <path d="M9 1 2 3.8v5.4c0 4.4 2.9 8.2 7 9.8 4.1-1.6 7-5.4 7-9.8V3.8L9 1Z" stroke="#4cc38a" stroke-width="1.6" stroke-linejoin="round"/>
+        <path d="m5.8 10 2.2 2.2 4.2-4.4" stroke="#4cc38a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Vigil Certus
+    </a>
     <nav class="nav-links" aria-label="Main">
       <a href="#how">How it works</a>
-      <a href="#packages">Packages</a>
-      <a href="#sample">Sample</a>
+      <a href="#services">Services</a>
+      <a href="#why">Why us</a>
       <a href="#faq">FAQ</a>
-      <a class="btn btn-primary btn-sm" href="https://cal.com/YOUR-LINK" target="_blank" rel="noopener">Book a call</a>
+      <a class="btn btn-primary btn-sm" href="#review">Get a free review</a>
     </nav>
   </div>
 </header>
 
 <main id="top">
 
+  <!-- HERO -->
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap">
       <div class="hero-grid">
         <div>
-          <p class="kicker"><b>Vigil Certus</b> · Security questionnaires and cyber insurance applications</p>
+          <p class="kicker">Security questionnaires and cyber insurance applications for B2B companies</p>
           <h1 id="hero-title">The questionnaire is on your desk. <span>We'll answer it, with proof.</span></h1>
-          <p class="lede">When a customer's security review or your cyber insurance renewal lands, we complete it accurately, back every answer with documented evidence, and fix the gaps it exposes. No security team required on your side.</p>
+          <p class="lede">We complete security questionnaires and cyber insurance applications accurately, back every answer with documented evidence, and help you fix the gaps they expose. No security team required on your side.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="https://cal.com/YOUR-LINK" target="_blank" rel="noopener">Book a 15-minute call</a>
-            <a class="link" href="mailto:hello@vigilcertus.com?subject=Questionnaire%20review">Send us your questionnaire</a>
+            <a class="btn btn-primary" href="#review">Get a free questionnaire review</a>
+            <a class="link" href="vigil-certus-sample-assessment.html" target="_blank" rel="noopener">See a sample assessment</a>
           </div>
-          <p class="hero-note">Free gap review on the document you already have. No commitment.</p>
+          <p class="hero-note">Free review of the document you already have. No commitment.</p>
         </div>
 
-        <div class="qcard" role="img" aria-label="Illustration: questionnaire items changing from Unknown to Answered, each with evidence attached">
+        <div class="qcard" role="img" aria-label="Illustration: questionnaire items changing from Unknown to Answered, each with a supporting evidence file attached">
           <div class="qcard-head" aria-hidden="true">
             <strong>Vendor security review</strong>
             <span>Prepared by Vigil Certus</span>
           </div>
           <div class="qrow" aria-hidden="true">
-            <div class="qtext"><span class="qid">IAM-04</span>Is MFA enforced on email and remote access?</div>
-            <div class="qstatus"><span class="pill pill-unknown">Unknown</span><span class="pill pill-answered">Answered</span><span class="evidence">Evidence attached</span></div>
+            <div class="qtext"><span class="qid">IAM-04</span>Is MFA enforced on email and remote access?<span class="qfile">Evidence attached · MFA_Policy_v2.pdf</span></div>
+            <div class="qstatus"><span class="pill pill-unknown">Unknown</span><span class="pill pill-answered">Answered</span></div>
           </div>
           <div class="qrow" aria-hidden="true">
-            <div class="qtext"><span class="qid">BCP-02</span>Are backups stored offline and tested?</div>
-            <div class="qstatus"><span class="pill pill-unknown">Unknown</span><span class="pill pill-answered">Answered</span><span class="evidence">Evidence attached</span></div>
+            <div class="qtext"><span class="qid">BCP-02</span>Are backups stored offline and tested?<span class="qfile">Evidence attached · Backup_Restore_Test.pdf</span></div>
+            <div class="qstatus"><span class="pill pill-unknown">Unknown</span><span class="pill pill-answered">Answered</span></div>
           </div>
           <div class="qrow" aria-hidden="true">
-            <div class="qtext"><span class="qid">IR-01</span>Is there a documented incident response plan?</div>
-            <div class="qstatus"><span class="pill pill-unknown">Unknown</span><span class="pill pill-answered">Answered</span><span class="evidence">Evidence attached</span></div>
+            <div class="qtext"><span class="qid">IR-01</span>Is there a documented incident response plan?<span class="qfile">Evidence attached · IR_Plan_v1.pdf</span></div>
+            <div class="qstatus"><span class="pill pill-unknown">Unknown</span><span class="pill pill-answered">Answered</span></div>
           </div>
           <div class="qrow" aria-hidden="true">
-            <div class="qtext"><span class="qid">END-03</span>Is endpoint detection deployed on all devices?</div>
-            <div class="qstatus"><span class="pill pill-unknown">Unknown</span><span class="pill pill-answered">Answered</span><span class="evidence">Evidence attached</span></div>
+            <div class="qtext"><span class="qid">END-03</span>Is endpoint detection deployed on all devices?<span class="qfile">Evidence attached · EDR_Coverage.pdf</span></div>
+            <div class="qstatus"><span class="pill pill-unknown">Unknown</span><span class="pill pill-answered">Answered</span></div>
           </div>
           <div class="qcard-foot" aria-hidden="true">
             <span>Every answer traced to evidence</span>
@@ -371,62 +355,113 @@
         </div>
       </div>
     </div>
-
-    <div class="voices">
-      <div class="wrap">
-        <ul>
-          <li>"Our biggest customer sent a 200-question security review and the deal is waiting on it."<cite>The customer</cite></li>
-          <li>"Our renewal asks about MFA, EDR, and backups, and we're not sure what to say."<cite>The insurer</cite></li>
-          <li>"Our MSP can answer yes or no, but nobody owns the whole document."<cite>The IT partner</cite></li>
-        </ul>
-      </div>
-    </div>
   </section>
 
-  <section class="section" id="how" aria-labelledby="how-title">
-    <div class="wrap how">
-      <div class="how-head">
-        <h2 id="how-title">From panic to a submitted, defensible answer in about two weeks.</h2>
-        <p class="intro measure">One point of contact, a structured process, and nothing submitted until you've reviewed it.</p>
+  <!-- PAIN -->
+  <section class="section" aria-labelledby="pain-title">
+    <div class="wrap split">
+      <div>
+        <h2 id="pain-title">The paperwork standing between you and the next contract.</h2>
+        <p class="intro measure">Most small and mid-sized companies have no one whose job is answering these. So they stall, guess, or say yes and hope.</p>
       </div>
-      <ol class="steps">
+      <ol class="pains">
         <li>
-          <span class="step-n">01</span>
-          <div><h3>Send it over</h3><p>Forward the questionnaire or insurance application. We review it free and tell you exactly where you stand.</p></div>
+          <div>
+            <h3>Stalled enterprise deals</h3>
+            <p>A 200-question security spreadsheet lands right before signature, and the deal waits until someone figures it out.</p>
+          </div>
         </li>
         <li>
-          <span class="step-n">02</span>
-          <div><h3>Assess</h3><p>A structured intake maps how your business actually runs against CIS Controls v8, the baseline insurers and buyers reference.</p></div>
+          <div>
+            <h3>Cyber insurance friction</h3>
+            <p>Renewal applications ask about MFA, endpoint detection, and backups. Inaccurate answers can raise premiums now and create problems at claim time later.</p>
+          </div>
         </li>
         <li>
-          <span class="step-n">03</span>
-          <div><h3>Answer and fix</h3><p>We prepare every answer with supporting evidence, draft the missing policies, and give you a prioritized plan for real gaps.</p></div>
-        </li>
-        <li>
-          <span class="step-n">04</span>
-          <div><h3>Stay ready</h3><p>You keep an organized evidence folder, so the next questionnaire or renewal takes days instead of weeks.</p></div>
+          <div>
+            <h3>The "yes" with nothing behind it</h3>
+            <p>Answering yes without documentation feels fine until a customer, auditor, or insurer asks to see it.</p>
+          </div>
         </li>
       </ol>
     </div>
   </section>
 
-  <section class="section section-white" aria-labelledby="twice-title">
+  <!-- HOW IT WORKS -->
+  <section class="section section-white" id="how" aria-labelledby="how-title">
     <div class="wrap">
-      <h2 class="statement" id="twice-title">Your application gets read twice: once at underwriting, and <span>again after a claim.</span></h2>
-      <ul class="points">
-        <li><strong>Answers you can defend.</strong>Every response traces back to evidence, not a guess or a blanket "yes."</li>
-        <li><strong>A paper trail on file.</strong>What was submitted, why, and the proof behind it, kept for when it's questioned later.</li>
-        <li><strong>Claims perspective.</strong>Founded by a licensed insurance adjuster with CompTIA Security+, who knows how statements get examined after a loss.</li>
-        <li><strong>Plain language.</strong>You'll understand every answer before you put your name on it.</li>
-      </ul>
+      <h2 id="how-title">How it works</h2>
+      <p class="intro measure">One point of contact, a structured process, and nothing submitted until you've reviewed and approved it.</p>
+      <ol class="steps">
+        <li>
+          <span class="step-n">01</span>
+          <div><h3>Accurate completion</h3><p>We handle the heavy lifting on vendor security questionnaires (SIG, CAIQ, and custom) and cyber insurance applications, based on how your business actually operates.</p></div>
+        </li>
+        <li>
+          <span class="step-n">02</span>
+          <div><h3>Evidence mapping</h3><p>Every "yes" is paired with documentation: policies, configuration screenshots, and records, organized so you can produce them on request.</p></div>
+        </li>
+        <li>
+          <span class="step-n">03</span>
+          <div><h3>Gap remediation</h3><p>When a questionnaire exposes a missing control or policy, we don't just flag it. We draft what's missing and give you a prioritized plan to close it.</p></div>
+        </li>
+      </ol>
     </div>
   </section>
 
+  <!-- SERVICES -->
+  <section class="section" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <h2 id="services-title">Two documents. One standard of proof.</h2>
+      <div class="services">
+        <div class="service">
+          <h3>Vendor security questionnaires</h3>
+          <p>For when a customer or prospect sends a security review before signing or renewing.</p>
+          <ul>
+            <li>SIG Lite, CAIQ, and custom enterprise questionnaires</li>
+            <li>Consistent, accurate answers across every format</li>
+            <li>An evidence folder you can reuse for the next one</li>
+            <li>Shorter waits between "send us your security info" and a signature</li>
+          </ul>
+        </div>
+        <div class="service">
+          <h3>Cyber insurance applications</h3>
+          <p>For first-time applications and renewals that ask what controls you actually have.</p>
+          <ul>
+            <li>New business applications and renewals</li>
+            <li>Answers that match the controls you actually have in place</li>
+            <li>Underwriter-ready documentation behind each answer</li>
+            <li>A record of what was submitted, kept for later</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="section section-white" id="why" aria-labelledby="why-title">
+    <div class="wrap">
+      <h2 class="statement" id="why-title">Your application gets read twice: once at underwriting, and <span>again after a claim.</span></h2>
+      <div class="why-body">
+        <div>
+          <p>Guessing on a security form, or letting an auto-fill tool answer for you, creates real exposure. If an answer doesn't match reality, it can surface when a customer audits you or when an insurer reviews a claim. We prepare every answer from real evidence, and you review and approve it before anything is submitted.</p>
+          <p class="founder">Founded by a licensed insurance adjuster with CompTIA Security+, who knows how statements get examined after a loss.</p>
+        </div>
+        <ul class="points">
+          <li><strong>Answers you can defend.</strong>Every response traces back to documentation, not a blanket "yes."</li>
+          <li><strong>A paper trail on file.</strong>What was submitted, why, and the evidence behind it, kept for when it's questioned.</li>
+          <li><strong>Plain language.</strong>You'll understand every answer before you put your name on it.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PACKAGES -->
   <section class="section" id="packages" aria-labelledby="pk-title">
     <div class="wrap">
       <div class="pk-head">
         <h2 id="pk-title">Fixed scope. Fixed price.<br />No hourly surprises.</h2>
-        <p class="intro">Every engagement starts with a short call to confirm which package fits. 50% to start, 50% on delivery.</p>
+        <p class="intro">Every engagement starts with a free review to confirm which package fits. 50% to start, 50% on delivery.</p>
       </div>
 
       <div class="tiers">
@@ -435,22 +470,21 @@
           <div class="tier-note"></div>
           <p class="tier-desc">One document, done right, on deadline.</p>
           <div class="price">$3,500</div>
-          <div class="price-meta">Starting at · <span class="num">10</span> business days</div>
+          <div class="price-meta">Starting at · 10 business days</div>
           <ul>
             <li>One questionnaire or cyber insurance application completed</li>
             <li>Focused gap assessment behind every answer</li>
             <li>Evidence for each response</li>
             <li>Documented record of what was submitted</li>
           </ul>
-          <a class="btn btn-secondary" href="https://cal.com/YOUR-LINK" target="_blank" rel="noopener">Book a call</a>
+          <a class="btn btn-secondary" href="#review">Get a free review</a>
         </div>
-
         <div class="tier emph">
           <div class="tier-name">Readiness</div>
           <div class="tier-note">Most clients start here</div>
           <p class="tier-desc">Answer this one and be ready for the next.</p>
           <div class="price">$6,500</div>
-          <div class="price-meta">Starting at · <span class="num">10</span> business days</div>
+          <div class="price-meta">Starting at · 10 business days</div>
           <ul>
             <li>Everything in Questionnaire Rescue</li>
             <li>Full CIS Controls v8 IG1 gap assessment</li>
@@ -459,22 +493,21 @@
             <li>Organized evidence folder</li>
             <li>One additional questionnaire within 90 days, included</li>
           </ul>
-          <a class="btn btn-primary" href="https://cal.com/YOUR-LINK" target="_blank" rel="noopener">Book a call</a>
+          <a class="btn btn-primary" href="#review">Get a free review</a>
         </div>
-
         <div class="tier">
           <div class="tier-name">Custom</div>
           <div class="tier-note"></div>
           <p class="tier-desc">Custom questionnaires, no existing documentation, or multiple frameworks.</p>
           <div class="price">$9,500+</div>
-          <div class="price-meta">Quoted after discovery · <span class="num">15</span> business days</div>
+          <div class="price-meta">Quoted after discovery · 15 business days</div>
           <ul>
             <li>Everything in Readiness</li>
             <li>Non-standard or enterprise-written questionnaires</li>
             <li>NIST CSF 2.0 mapping for executive reporting</li>
             <li>SOC 2 pre-readiness guidance</li>
           </ul>
-          <a class="btn btn-secondary" href="https://cal.com/YOUR-LINK" target="_blank" rel="noopener">Book a call</a>
+          <a class="btn btn-secondary" href="#review">Get a free review</a>
         </div>
       </div>
 
@@ -490,6 +523,7 @@
     </div>
   </section>
 
+  <!-- DO / DON'T -->
   <section class="section section-white" aria-labelledby="bounds-title">
     <div class="wrap">
       <h2 id="bounds-title">What we do, and what we don't.</h2>
@@ -507,7 +541,7 @@
           <h3>What we don't do</h3>
           <ul>
             <li>Issue certifications, audits, or SOC 2 reports</li>
-            <li>Guarantee insurance approval or a contract award</li>
+            <li>Promise insurance approval or a contract award</li>
             <li>Provide legal advice</li>
             <li>Submit anything you haven't reviewed and approved</li>
           </ul>
@@ -516,48 +550,101 @@
     </div>
   </section>
 
+  <!-- FAQ -->
   <section class="section" id="faq" aria-labelledby="faq-title">
-    <div class="wrap faq-grid">
+    <div class="wrap split">
       <h2 id="faq-title">Common questions</h2>
-      <div>
-        <details>
-          <summary>What kinds of questionnaires do you handle?</summary>
-          <p>Standard formats like SIG Lite and CAIQ, custom questionnaires written by enterprise buyers, and cyber insurance new-business and renewal applications.</p>
-        </details>
-        <details>
-          <summary>Do you need access to our systems?</summary>
-          <p>Usually not. Most of the work runs on a structured intake and the documentation you already have. If verification needs a configuration check, we walk through it with you, and nothing happens without your written approval.</p>
-        </details>
-        <details>
-          <summary>How fast can you turn it around?</summary>
-          <p>Standard delivery is 10 business days for Questionnaire Rescue and Readiness, and 15 for Custom. Rush delivery in under 5 business days is available when a deadline requires it.</p>
-        </details>
-        <details>
-          <summary>Who signs off on the final answers?</summary>
-          <p>You do. We prepare and document every answer, you review and approve it, and you submit it. That keeps the record accurate and the decision yours.</p>
-        </details>
-        <details>
-          <summary>We're an MSP. Can we bring you in for our clients?</summary>
-          <p>Yes. We can handle the full questionnaire or renewal review under our own scope of work while you keep the client relationship. Ask about partner pricing on a call.</p>
-        </details>
-        <details>
-          <summary>How do you handle the documents we send?</summary>
-          <p>Send questionnaires by email to our inbox rather than through third-party forms. Documents are used only for your engagement and handled under the confidentiality terms in our agreement.</p>
-        </details>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" aria-controls="a1" id="q1">How fast can you turn around an urgent questionnaire?</button>
+          <div class="faq-a" id="a1" role="region" aria-labelledby="q1">Standard delivery is 10 business days for Questionnaire Rescue and Readiness, and 15 for Custom. When a deal or renewal deadline is close, rush delivery in under 5 business days is available.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" aria-controls="a2" id="q2">What if we don't have formal policies written yet?</button>
+          <div class="faq-a" id="a2" role="region" aria-labelledby="q2">That's common, and it's often the main gap. Most small companies already do more than they've documented. We draft the core policies based on how you actually operate, and you review and adopt them.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" aria-controls="a3" id="q3">Why does documented evidence matter for cyber insurance?</button>
+          <div class="faq-a" id="a3" role="region" aria-labelledby="q3">Your application describes the controls you have in place, and those statements can be reviewed again if you file a claim. Having documentation behind each answer means you can show what was true when you applied.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" aria-controls="a4" id="q4">Which frameworks do you support?</button>
+          <div class="faq-a" id="a4" role="region" aria-labelledby="q4">We assess against CIS Controls v8, the baseline most insurers and buyers reference, and can map results to NIST CSF 2.0. We handle SIG Lite, CAIQ, custom enterprise questionnaires, and cyber insurance applications, and can help you prepare ahead of a SOC 2 audit performed by a CPA firm.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" aria-controls="a5" id="q5">Do you need access to our systems?</button>
+          <div class="faq-a" id="a5" role="region" aria-labelledby="q5">Usually not. Most of the work runs on a structured intake and the documentation you already have. If an answer needs a configuration check, we walk through it with you, and nothing happens without your written approval.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" aria-controls="a6" id="q6">Who signs off on the final answers?</button>
+          <div class="faq-a" id="a6" role="region" aria-labelledby="q6">You do. We prepare and document every answer, you review and approve it, and you submit it. That keeps the record accurate and the decision yours.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" aria-controls="a7" id="q7">We're an MSP. Can we bring you in for our clients?</button>
+          <div class="faq-a" id="a7" role="region" aria-labelledby="q7">Yes. We can handle the full questionnaire or renewal review under our own scope of work while you keep the client relationship. Mention it in the form below and we'll cover partner pricing.</div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="closing" aria-labelledby="close-title">
+  <!-- REVIEW FORM -->
+  <section class="review" id="review" aria-labelledby="review-title">
     <div class="wrap">
-      <div>
-        <h2 id="close-title">Have a questionnaire or renewal on your desk?</h2>
-        <p>Send it over. We'll tell you exactly where the gaps are and what it takes to close them, before you commit to anything.</p>
+      <div class="review-copy">
+        <h2 id="review-title">Get a free questionnaire review.</h2>
+        <p>Tell us what's on your desk. We'll review it and tell you exactly where the gaps are and what it takes to close them, before you commit to anything.</p>
+        <div class="review-alt">
+          <p>Prefer to talk? <a class="link" href="https://cal.com/YOUR-LINK" target="_blank" rel="noopener">Book a 15-minute call</a></p>
+          <p>Have the document ready? Email it to <a class="link" href="mailto:hello@vigilcertus.com?subject=Questionnaire%20review">hello@vigilcertus.com</a></p>
+        </div>
       </div>
-      <div class="closing-actions">
-        <a class="btn btn-primary" href="https://cal.com/YOUR-LINK" target="_blank" rel="noopener">Book a 15-minute call</a>
-        <a class="link" href="mailto:hello@vigilcertus.com?subject=Questionnaire%20review">or email hello@vigilcertus.com</a>
-      </div>
+
+      <form id="review-form" action="https://formspree.io/f/YOUR-FORM-ID" method="POST" novalidate>
+        <div class="row-2">
+          <div class="field">
+            <label for="f-name">Name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required />
+          </div>
+          <div class="field">
+            <label for="f-email">Work email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required />
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-company">Company</label>
+          <input id="f-company" name="company" type="text" autocomplete="organization" required />
+        </div>
+        <div class="row-2">
+          <div class="field">
+            <label for="f-need">What do you need help with?</label>
+            <select id="f-need" name="need" required>
+              <option value="" disabled selected>Select one</option>
+              <option>Security questionnaire</option>
+              <option>Cyber insurance application or renewal</option>
+              <option>Both</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-timeline">Timeline</label>
+            <select id="f-timeline" name="timeline" required>
+              <option value="" disabled selected>Select one</option>
+              <option>This week</option>
+              <option>Within 30 days</option>
+              <option>Just exploring</option>
+            </select>
+          </div>
+        </div>
+
+        <input type="hidden" name="ref" id="f-ref" />
+        <input type="hidden" name="utm_source" id="f-utm_source" />
+        <input type="hidden" name="utm_campaign" id="f-utm_campaign" />
+        <input type="hidden" name="_subject" value="New free review request (vigilcertus.com)" />
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true" />
+
+        <button class="btn btn-primary" type="submit">Request my free review</button>
+        <p class="form-note">No file uploads here. If you have the questionnaire ready, email it to <a href="mailto:hello@vigilcertus.com?subject=Questionnaire%20review">hello@vigilcertus.com</a>.</p>
+        <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+      </form>
     </div>
   </section>
 
@@ -565,10 +652,81 @@
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Vigil Certus · Leander, Texas</span>
-    <a href="mailto:hello@vigilcertus.com">hello@vigilcertus.com</a>
+    <span>© 2026 Vigil Certus · Security questionnaires, answered with proof · Leander, Texas</span>
+    <nav aria-label="Footer">
+      <a href="#how">How it works</a>
+      <a href="#packages">Packages</a>
+      <a href="vigil-certus-sample-assessment.html">Sample</a>
+      <a href="mailto:hello@vigilcertus.com">hello@vigilcertus.com</a>
+    </nav>
   </div>
 </footer>
+
+<script>
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!open));
+      document.getElementById(btn.getAttribute('aria-controls')).classList.toggle('open', !open);
+    });
+  });
+
+  // Capture campaign attribution from the URL (e.g. ?ref=saas-1&utm_source=listkit)
+  (function () {
+    var params = new URLSearchParams(window.location.search);
+    ['ref', 'utm_source', 'utm_campaign'].forEach(function (key) {
+      var el = document.getElementById('f-' + key);
+      if (el && params.get(key)) el.value = params.get(key);
+    });
+  })();
+
+  // Form submit
+  (function () {
+    var form = document.getElementById('review-form');
+    var status = document.getElementById('form-status');
+    var emailFallback = 'Please email us directly at <a href="mailto:hello@vigilcertus.com">hello@vigilcertus.com</a>.';
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      status.className = 'form-status';
+
+      if (!form.checkValidity()) {
+        status.className = 'form-status err';
+        status.textContent = 'Please fill in every field so we can review your request.';
+        var firstBad = form.querySelector(':invalid');
+        if (firstBad) firstBad.focus();
+        return;
+      }
+
+      if (form.action.indexOf('YOUR-FORM-ID') !== -1) {
+        status.className = 'form-status err';
+        status.innerHTML = 'The form isn\'t connected yet. ' + emailFallback;
+        return;
+      }
+
+      var button = form.querySelector('button[type="submit"]');
+      button.disabled = true;
+      button.textContent = 'Sending...';
+
+      fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
+        .then(function (res) {
+          if (!res.ok) throw new Error('bad status');
+          form.reset();
+          status.className = 'form-status ok';
+          status.textContent = 'Got it. We\'ll reply within one business day with next steps for your free review.';
+        })
+        .catch(function () {
+          status.className = 'form-status err';
+          status.innerHTML = 'Something went wrong sending the form. ' + emailFallback;
+        })
+        .finally(function () {
+          button.disabled = false;
+          button.textContent = 'Request my free review';
+        });
+    });
+  })();
+</script>
 
 </body>
 </html>
